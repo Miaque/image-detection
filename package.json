@@ -1,0 +1,9 @@
+{
+    "name": "image-detector",
+    "version": "1.0.0",
+    "type": "module",
+    "private": true,
+    "dependencies": {
+        "undici": "^7.20.0"
+    }
+}
